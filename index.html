@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>SASIE — Sustainable Fashion Museum</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  background: #ffffff;
+  color: #111;
+  line-height: 1.9;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  margin-left: 30px;
+  font-size: 0.95rem;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1521334884684-d80222895322");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 100px 80px;
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  color: white;
+  font-weight: 500;
+  max-width: 800px;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 160px 40px;
+}
+
+/* ANIMATIES */
+.fade {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1.4s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+p {
+  font-size: 1.15rem;
+  max-width: 900px;
+  margin-bottom: 30px;
+}
+
+/* IMAGES */
+.image {
+  margin: 100px 0;
+}
+
+.image img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+/* FOOTER */
+footer {
+  background: #f2f2f2;
+  padding: 80px 40px;
+  text-align: center;
+  color: #666;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <strong>SASIE</strong>
+  <div>
+    <a href="#over">Over</a>
+    <a href="#fashion">Fashion</a>
+    <a href="#ghana">Ghana</a>
+    <a href="#bezoek">Bezoek</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>SASIE<br>Sustainable Fashion Stortmuseum</h1>
+</div>
+
+<!-- OVER -->
+<section id="over" class="fade">
+<h2>Over SASIE</h2>
+
+<p>
+SASIE is een museum dat duurzame mode onderzoekt binnen een mondiale,
+ecologische en sociale context. Het museum vertrekt vanuit de realiteit
+van overproductie en textielafval, en confronteert bezoekers met de
+gevolgen van fast fashion.
+</p>
+
+<p>
+De term “Stortmuseum” verwijst bewust naar het eindpunt van kleding:
+wanneer mode haar waarde verliest en verandert in afval.
+SASIE plaatst dit eindpunt centraal en gebruikt het als vertrekpunt
+voor reflectie, bewustwording en verandering.
+</p>
+
+<p>
+Mode wordt in SASIE niet gepresenteerd als trend, maar als cultureel object
+dat verantwoordelijkheid draagt. Elk kledingstuk vertelt een verhaal
+over productie, consumptie en impact.
+</p>
+</section>
+
+<!-- FASHION -->
+<section id="fashion" class="fade">
+<h2>Fashion as Art & Culture</h2>
+
+<p>
+SASIE toont duurzame mode op dezelfde manier als haute couture:
+met aandacht voor vorm, textuur, silhouet en concept.
+De tentoongestelde ontwerpen bewijzen dat duurzaamheid geen beperking is,
+maar een bron van creativiteit.
+</p>
+
+<p>
+Door mode te benaderen als kunstvorm, doorbreekt SASIE het idee dat
+duurzame kleding minderwaardig zou zijn. Integendeel:
+duurzame fashion is toekomstgericht, innovatief en esthetisch krachtig.
+</p>
+
+<div class="image">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+</div>
+
+<div class="image">
+<img src="https://images.unsplash.com/photo-1520974735194-6c9c5e72b6c6">
+</div>
+
+<p>
+Deze beelden tonen mode zoals ze thuishoort in een museumcontext:
+editorial, zorgvuldig gecureerd en losgekoppeld van massaconsumptie.
+</p>
+</section>
+
+<!-- GHANA -->
+<section id="ghana" class="fade">
+<h2>De Realiteit van Textielafval</h2>
+
+<p>
+Achter de esthetiek van mode schuilt een harde realiteit.
+Miljoenen tonnen afgedankte kleding verlaten jaarlijks Europa en Noord-Amerika
+en belanden op stortplaatsen in landen zoals Ghana.
+</p>
+
+<p>
+In en rond Accra stapelen bergen kleding zich op. Wat ooit modieus was,
+verandert daar in afval. Deze beelden zijn confronterend,
+maar essentieel om de volledige levenscyclus van mode te begrijpen.
+</p>
+
+<div class="image">
+<img src="https://images.unsplash.com/photo-1605276373954-0c4a0dac5b12">
+</div>
+
+<div class="image">
+<img src="https://images.unsplash.com/photo-1616531770192-6eaea74f1b1b">
+</div>
+
+<p>
+SASIE toont deze beelden bewust en zonder filter.
+Niet om te choqueren, maar om verantwoordelijkheid te creëren.
+Zonder confrontatie is er geen verandering.
+</p>
+
+<p>
+Door deze realiteit te plaatsen naast hoogwaardige modeontwerpen,
+maakt het museum duidelijk dat elke aankoop gevolgen heeft —
+ver weg, maar onlosmakelijk verbonden.
+</p>
+</section>
+
+<!-- BEZOEK -->
+<section id="bezoek" class="fade">
+<h2>Bezoek SASIE</h2>
+
+<p><strong>Locatie</strong><br>
+Gent, België</p>
+
+<p><strong>Openingsuren</strong><br>
+Maandag – Zaterdag: 10:00 – 18:00<br>
+Zondag & feestdagen: gesloten
+</p>
+
+<p><strong>Doel</strong><br>
+SASIE richt zich op studenten, ontwerpers, onderzoekers
+en bezoekers die mode willen begrijpen buiten trends en consumptie.
+</p>
+
+<p><strong>Contact</strong><br>
+info@sasie-museum.be
+</p>
+</section>
+
+<footer>
+© 2026 SASIE — Sustainable Fashion Stortmuseum
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
